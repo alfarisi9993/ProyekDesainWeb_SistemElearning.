@@ -52,18 +52,31 @@ DAFTAR FITUR
 STRUKTUR FILE
 ProyekDesainWeb_25670047,25670042/
 ├── index.html                  # Kerangka utama halaman web & formulir
+
 ├── css/
+
 │   └── style.css               # Tema warna khusus, layout hero, & efek transisi
+
 ├── js/
+
 │   └── app.js                  # Data in-memory, render tabel, CRUD, & validasi form
+
 ├── vendor/
+
 │   ├── bootstrap.min.css       # Bootstrap v5.3.3 CSS
+
 │   └── bootstrap.bundle.min.js # Bootstrap v5.3.3 JS (termasuk Popper)
+
 ├── assets/
+
 │   ├── logo.svg                # Logo RuangKelas
+
 │   ├── kampusku.jpg            # Latar belakang hero
+
 │   ├── mahasiswa.webp          # Ilustrasi Mahasiswa
+
 │   └── dosen.png               # Ilustrasi Dosen
+
 └── README.md                   # Dokumentasi proyek
 
 LANGKAH MENJALANKAN WEBSITE
