@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RuangKelas · Sistem E-Learning</title>
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="vendor/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg navbar-dark rk-navbar shadow-sm" aria-label="Navigasi utama">
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="#beranda">
+            <img src="assets/logo.svg" alt="" width="30" height="30" class="rounded" />
+            <span>Ruang<span class="text-info">Kelas</span></span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#topNav"
+            aria-controls="topNav"
+            aria-expanded="false"
+            aria-label="Buka navigasi"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="topNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="#beranda">Beranda</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#data">Data</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#pendaftaran">Pendaftaran</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#laporan">Laporan</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#formulir">Formulir</a>
+              </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-2">
+              <button class="btn btn-outline-light btn-sm" type="button" id="searchButton">Cari Data</button>
+              <button class="btn btn-light btn-sm text-primary fw-semibold" type="button" id="profile">Admin</button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- BERANDA INTERAKTIF  -->
+      <section id="beranda" class="rk-hero">
+        <div id="heroCarousel" class="carousel slide w-100" data-bs-ride="carousel" data-bs-interval="5000">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide Data"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide Pendaftaran"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide Laporan"></button>
+          </div>
+
+          <div class="carousel-inner container">
+            <!-- Slide 1: Data -->
+            <div class="carousel-item active">
+              <div class="row align-items-center g-4 py-4 py-lg-5">
+                <div class="col-lg-5 text-white">
+                  <span class="badge bg-info text-dark mb-3 px-3 py-2">Sistem E-Learning Terpadu</span>
+                  <h1 class="display-5 fw-bold mb-3">Kelola Data Akademik Lebih Cepat</h1>
+                  <p class="lead text-white-50 mb-4">
+                    Akses data utama Mahasiswa dan Dosen beserta 5 database pendukung secara terpusat.
+                  </p>
+                  <a href="#data" class="btn btn-light btn-lg text-primary fw-semibold px-4 shadow-sm">Lihat data</a>
+                </div>
+                <div class="col-lg-7">
+                  <div class="rk-slide-visual rk-slide-visual--dominant p-4 p-lg-5 text-center">
+                    <img src="assets/mahasiswa.webp" alt="Data Akademik Mahasiswa" class="img-fluid rk-hero-img" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: Pendaftaran -->
+            <div class="carousel-item">
+              <div class="row align-items-center g-4 py-4 py-lg-5">
+                <div class="col-lg-5 text-white">
+                  <span class="badge bg-info text-dark mb-3 px-3 py-2">Registrasi Online</span>
+                  <h2 class="display-5 fw-bold mb-3">Pendaftaran Mahasiswa &amp; Dosen</h2>
+                  <p class="lead text-white-50 mb-4">
+                    Pilih peran langsung di halaman pendaftaran, lengkapi data, dan unggah berkas pendukung.
+                  </p>
+                  <a href="#pendaftaran" class="btn btn-light btn-lg text-primary fw-semibold px-4 shadow-sm">Daftar sekarang</a>
+                </div>
+                <div class="col-lg-7">
+                  <div class="rk-slide-visual rk-slide-visual--dominant p-4 p-lg-5 text-center">
+                    <img src="assets/dosen.png" alt="Pendaftaran Mahasiswa dan Dosen" class="img-fluid rk-hero-img" />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: Laporan -->
+            <div class="carousel-item">
+              <div class="row align-items-center g-4 py-4 py-lg-5">
+                <div class="col-lg-5 text-white">
+                  <span class="badge bg-info text-dark mb-3 px-3 py-2">Rekapitulasi</span>
+                  <h2 class="display-5 fw-bold mb-3">Laporan KRS &amp; Pengampu Kuliah</h2>
+                  <p class="lead text-white-50 mb-4">
+                    Pantau rekap mahasiswa beserta KRS/pengumpulan tugas dan dosen pengampu mata kuliah.
+                  </p>
+                  <a href="#laporan" class="btn btn-light btn-lg text-primary fw-semibold px-4 shadow-sm">Lihat laporan</a>
+                </div>
+                <div class="col-lg-7">
+                  <div class="rk-slide-visual rk-slide-visual--dominant p-4 p-lg-5 text-center">
+                    <img src="assets/logo.svg" alt="Laporan Akademik" class="img-fluid rk-hero-img" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Sebelumnya">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Berikutnya">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+
+      <div class="container py-5">
+        <!-- HALAMAN DATA -->
+        <section id="data" class="mb-5">
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+            <div>
+              <h2 class="fw-bold text-primary mb-1">Data Sistem E-Learning</h2>
+              <p class="text-muted mb-0">Pilih kategori data di bawah untuk menampilkan isi tabel.</p>
+            </div>
+            <span class="badge bg-primary-subtle text-primary fs-6 px-3 py-2" id="activeDbBadge"></span>
+          </div>
+
+          <!-- 2 Data : Mahasiswa & Dosen -->
+          <div class="row g-3 mb-3" id="primaryDbCards"></div>
+
+          <!-- 5 Data Pendukung -->
+          <div class="row g-3 mb-4" id="secondaryDbCards"></div>
+
+          <!-- Tabel Data Aktif -->
+          <div class="card border-0 shadow-sm rk-glass-card">
+            <div class="card-header bg-white border-bottom py-3 d-flex flex-wrap justify-content-between align-items-center gap-2">
+              <h3 class="h5 fw-bold text-primary mb-0" id="title">Data Mahasiswa</h3>
+              <div class="d-flex flex-wrap gap-2" id="tableActions"></div>
+            </div>
+            <div class="card-body p-0">
+              <div class="table-responsive" id="dataTableWrapper"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HALAMAN PENDAFTARAN -->
+        <section id="pendaftaran" class="mb-5">
+          <div class="mb-4">
+            <h2 class="fw-bold text-primary mb-1">Pendaftaran Akun</h2>
+            <p class="text-muted mb-0">Pilih jenis pendaftaran sesuai peran Anda di RuangKelas.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card h-100 border-0 shadow-sm rk-role-card">
+                <div class="card-body p-4 d-flex align-items-center gap-4">
+                  <img src="assets/mahasiswa.webp" alt="Ikon Mahasiswa" class="rk-role-icon flex-shrink-0" />
+                  <div>
+                    <h3 class="h5 fw-bold text-primary">Mahasiswa</h3>
+                    <p class="text-muted small mb-3">Registrasi akun mahasiswa lengkap dengan NIM, data diri, alamat, dan berkas pendukung.</p>
+                    <a href="#formulir" class="btn btn-primary px-4" data-role="mahasiswa">Daftar Mahasiswa</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card h-100 border-0 shadow-sm rk-role-card">
+                <div class="card-body p-4 d-flex align-items-center gap-4">
+                  <img src="assets/dosen.png" alt="Ikon Dosen" class="rk-role-icon flex-shrink-0" />
+                  <div>
+                    <h3 class="h5 fw-bold text-primary">Dosen</h3>
+                    <p class="text-muted small mb-3">Registrasi akun dosen lengkap dengan NIDN/NIP, pendidikan terakhir, dan berkas pendukung.</p>
+                    <a href="#formulir" class="btn btn-outline-primary px-4" data-role="dosen">Daftar Dosen</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HALAMAN LAPORAN  -->
+        <section id="laporan" class="mb-5">
+          <div class="mb-4">
+            <h2 class="fw-bold text-primary mb-1">Laporan Akademik</h2>
+            <p class="text-muted mb-0">Rekapan data mahasiswa (KRS &amp; pengumpulan tugas) serta dosen pengampu mata kuliah.</p>
+          </div>
+          <div class="row g-4">
+            <div class="col-12">
+              <div class="card border-0 shadow-sm">
+                <div class="card-header bg-primary text-white py-3">
+                  <h3 class="h6 fw-bold mb-0">Rekapan Data Mahasiswa dengan KRS &amp; Pengumpulan</h3>
+                </div>
+                <div class="card-body p-0">
+                  <div class="table-responsive" id="reportMahasiswaWrapper"></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="card border-0 shadow-sm">
+                <div class="card-header bg-primary text-white py-3">
+                  <h3 class="h6 fw-bold mb-0">Rekapan Data Dosen dengan Mata Kuliah yang Diampu</h3>
+                </div>
+                <div class="card-body p-0">
+                  <div class="table-responsive" id="reportDosenWrapper"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HALAMAN FORMULIR -->
+        <section id="formulir" class="mb-4">
+          <div class="card border-0 shadow-sm rk-form-card">
+            <div class="card-header bg-primary text-white py-3">
+              <h2 class="h4 fw-bold mb-0" id="formTitle">Formulir Pendaftaran Mahasiswa</h2>
+            </div>
+            <div class="card-body p-4">
+              <form id="registrationForm" class="row g-3" novalidate>
+                <div class="col-md-4">
+                  <label for="roleSelect" class="form-label fw-semibold">Jenis Pendaftaran</label>
+                  <select id="roleSelect" class="form-select" required>
+                    <option value="mahasiswa">Mahasiswa</option>
+                    <option value="dosen">Dosen</option>
+                  </select>
+                </div>
+
+                <div class="col-md-8">
+                  <label for="fullName" class="form-label fw-semibold">Nama Lengkap</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="Masukkan nama lengkap" required />
+                  <div class="invalid-feedback">Nama lengkap wajib diisi.</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label for="identityNumber" class="form-label fw-semibold" id="identityLabel">NIM</label>
+                  <input type="text" class="form-control" id="identityNumber" placeholder="Masukkan nomor identitas" required />
+                  <div class="invalid-feedback">Nomor identitas wajib diisi.</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label for="phoneInput" class="form-label fw-semibold">No. Telp</label>
+                  <input type="tel" class="form-control" id="phoneInput" inputmode="numeric" placeholder="Contoh: 081234567890" required />
+                  <div class="invalid-feedback">No. Telp wajib diisi dengan angka saja.</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label for="emailInput" class="form-label fw-semibold">Email</label>
+                  <input type="email" class="form-control" id="emailInput" placeholder="nama@email.com" required />
+                  <div class="invalid-feedback" id="emailFeedback">Email wajib diisi dan harus mengandung tanda @.</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label for="birthDate" class="form-label fw-semibold">Tanggal Lahir</label>
+                  <input type="date" class="form-control" id="birthDate" required />
+                  <div class="invalid-feedback">Tanggal lahir wajib diisi.</div>
+                </div>
+
+                <div class="col-md-4">
+                  <label for="maritalStatus" class="form-label fw-semibold">Status Pernikahan</label>
+                  <select id="maritalStatus" class="form-select" required>
+                    <option value="" selected disabled>Pilih status...</option>
+                    <option value="Belum Menikah">Belum Menikah</option>
+                    <option value="Sudah Menikah">Sudah Menikah</option>
+                  </select>
+                  <div class="invalid-feedback">Pilih status pernikahan.</div>
+                </div>
+
+                <!-- Khusus Dosen -->
+                <div class="col-md-4 d-none" id="educationWrapper">
+                  <label for="lastEducation" class="form-label fw-semibold">Pendidikan Terakhir</label>
+                  <select id="lastEducation" class="form-select">
+                    <option value="" selected disabled>Pilih pendidikan...</option>
+                    <option value="S2">S2 (Magister)</option>
+                    <option value="S3">S3 (Doktor)</option>
+                    <option value="Profesor">Profesor</option>
+                  </select>
+                  <div class="invalid-feedback">Pendidikan terakhir wajib dipilih untuk dosen.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="addressInput" class="form-label fw-semibold">Alamat</label>
+                  <textarea class="form-control" id="addressInput" rows="2" placeholder="Masukkan alamat lengkap" required></textarea>
+                  <div class="invalid-feedback">Alamat wajib diisi.</div>
+                </div>
+
+                <div class="col-12">
+                  <label for="supportFile" class="form-label fw-semibold">Upload Berkas Pendukung</label>
+                  <input type="file" class="form-control" id="supportFile" accept=".pdf,.jpg,.jpeg,.png" required />
+                  <div class="form-text">Format didukung: PDF, JPG, atau PNG.</div>
+                  <div class="invalid-feedback">Silakan unggah berkas pendukung.</div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="termsCheck" required />
+                    <label class="form-check-label" for="termsCheck">
+                      Saya menyetujui semua s&amp;k berlaku
+                    </label>
+                    <div class="invalid-feedback">Anda wajib menyetujui S&amp;K yang berlaku.</div>
+                  </div>
+                </div>
+
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn btn-primary btn-lg px-5">Kirim Pendaftaran</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="modal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header bg-primary text-white">
+            <h2 class="modal-title fs-5" id="modalTitle"></h2>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
+          </div>
+          <div class="modal-body" id="modalBody"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div class="toast align-items-center text-bg-primary border-0" id="toast" role="status" aria-live="polite">
+        <div class="d-flex">
+          <div class="toast-body" id="toastBody"></div>
+          <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Tutup"></button>
+        </div>
+      </div>
+    </div>
+
+    <script src="vendor/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

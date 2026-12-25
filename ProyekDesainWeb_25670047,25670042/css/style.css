@@ -1,0 +1,120 @@
+:root {
+  --rk-blue-dark: #0b2e6f;
+  --rk-blue: #1d4ed8;
+  --rk-blue-light: #dbeafe;
+  --rk-surface: #f0f5ff;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  background-color: var(--rk-surface);
+  color: #0f172a;
+}
+
+.rk-navbar {
+  background: linear-gradient(90deg, var(--rk-blue-dark), var(--rk-blue));
+}
+
+/*  background*/
+.rk-hero {
+  position: relative;
+  background:
+    linear-gradient(120deg, rgba(11, 46, 111, 0.9), rgba(29, 78, 216, 0.78)),
+    url("../assets/kampusku.jpg") center / cover no-repeat;
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.rk-slide-visual {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 1.75rem;
+  backdrop-filter: blur(8px);
+}
+
+.rk-slide-visual--dominant {
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rk-hero-img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 30px rgba(7, 25, 68, 0.35));
+}
+
+/* Kartu Data Dominan (Mahasiswa & Dosen) */
+.rk-db-card {
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  background-color: #ffffff;
+}
+
+.rk-db-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.75rem 1.5rem rgba(29, 78, 216, 0.12);
+}
+
+.rk-db-card.active {
+  border-color: var(--rk-blue);
+  background: linear-gradient(135deg, #ffffff, var(--rk-blue-light));
+}
+
+.rk-db-primary-icon {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  border-radius: 1rem;
+  background: var(--rk-blue-light);
+  padding: 0.4rem;
+}
+
+.rk-role-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.rk-role-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.75rem 1.5rem rgba(29, 78, 216, 0.12);
+}
+
+.rk-role-icon {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+  border-radius: 1rem;
+  background: var(--rk-blue-light);
+  padding: 0.5rem;
+}
+
+.table thead th {
+  white-space: nowrap;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 991.98px) {
+  .rk-hero {
+    min-height: auto;
+  }
+
+  .rk-slide-visual--dominant {
+    min-height: 240px;
+  }
+
+  .rk-hero-img {
+    max-height: 220px;
+  }
+}
